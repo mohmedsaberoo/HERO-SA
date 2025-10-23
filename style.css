@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Tajawal:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Tajawal', sans-serif;
+  overflow-x: hidden;
+}
+
+/* الهيدر */
+header {
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+.logo {
+  font-size: 26px;
+  color: #fff;
+}
+
+.logo span {
+  color: #8b5cf6;
+}
+
+/* القايمة */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #8b5cf6;
+}
+
+/* البطل */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 0 100px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.image-box img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #8b5cf6;
+  box-shadow: 0 0 30px #8b5cf680;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.image-box img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px #8b5cf6;
+}
+
+/* النص */
+.text-box h3 {
+  color: #ccc;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.text-box h1 {
+  font-size: 48px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.text-box p {
+  max-width: 400px;
+  line-height: 1.7;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.btns {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, #7e22ce, #8b5cf6);
+  color: #fff;
+  box-shadow: 0 0 15px #8b5cf6;
+}
+
+.btn.primary:hover {
+  box-shadow: 0 0 25px #a78bfa;
+}
+
+.btn.secondary {
+  border: 2px solid #8b5cf6;
+  color: #8b5cf6;
+}
+
+.btn.secondary:hover {
+  background: #8b5cf6;
+  color: #fff;
+}
+
+/* خلفية ضوء متحرك */
+.glow-bg {
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 20% 20%, rgba(139,92,246,0.3), transparent 70%),
+              radial-gradient(circle at 80% 80%, rgba(168,85,247,0.25), transparent 70%);
+  animation: moveGlow 8s infinite alternate;
+  z-index: -1;
+}
+
+@keyframes moveGlow {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-10%, -10%); }
+}
+
+/* الموبايل */
+@media (max-width: 768px) {
+  header {
+    padding: 15px 30px;
+  }
+  .hero {
+    flex-direction: column;
+    gap: 40px;
+    padding: 100px 30px;
+  }
+  .text-box h1 {
+    font-size: 36px;
+  }
+  .image-box img {
+    width: 240px;
+    height: 240px;
+  }
+}

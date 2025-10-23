@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أعمالي | أبو صابر</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Tajawal:wght@500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: 'Tajawal', sans-serif;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 80px 20px;
+    }
+
+    h1 {
+      font-size: 40px;
+      color: #b794f6;
+      text-align: center;
+      margin-bottom: 50px;
+      position: relative;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .glow-bg {
+      position: fixed;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 20% 20%, rgba(139,92,246,0.15), transparent 70%),
+                  radial-gradient(circle at 80% 80%, rgba(168,85,247,0.1), transparent 70%);
+      animation: moveGlow 8s infinite alternate;
+      z-index: -1;
+    }
+
+    @keyframes moveGlow {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-10%, -10%); }
+    }
+
+    .works-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      width: 100%;
+      max-width: 1100px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .card {
+      background: rgba(30, 30, 30, 0.7);
+      border: 2px solid #8b5cf6;
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      transition: 0.4s;
+      box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+    }
+
+    .card h3 {
+      color: #c4b5fd;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #fff;
+      background: linear-gradient(90deg, #7e22ce, #8b5cf6);
+      box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+      transition: 0.3s;
+    }
+
+    .card a:hover {
+      box-shadow: 0 0 25px #a78bfa;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 60px;
+      text-align: center;
+      color: #888;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 32px;
+      }
+      .works-container {
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow-bg"></div>
+
+  <h1>🎨 أعمالي</h1>
+
+  <div class="works-container">
+    <div class="card">
+      <h3>Generations Site</h3>
+      <a href="https://mohmedsaberoo.github.io/generations-site/" target="_blank">مشاهدة المشروع</a>
+    </div>
+
+    <div class="card">
+      <h3>Web Hero</h3>
+      <a href="https://mohmedsaberoo.github.io/Web_Hero..-/?fbclid=Iwb21leANm21pjbGNrA2bbVGV4dG4DYWVtAjExAAEees-1IlWoxe9MBYGxnvXWPS3hUZPcS2hDPJYxZErkcS_YF_AaCt6ZeHcQAm8_aem_trLfiUXuZbPr2fi2AO9Gzw" target="_blank">مشاهدة المشروع</a>
+    </div>
+
+    <div class="card">
+      <h3>GPT2 Bot</h3>
+      <a href="https://mohmedsaberoo.github.io/GPT2_BOT/" target="_blank">مشاهدة المشروع</a>
+    </div>
+
+    <div class="card">
+      <h3>Web Hero (نسخة 2)</h3>
+      <a href="https://mohmedsaberoo.github.io/Web_Hero-/" target="_blank">مشاهدة المشروع</a>
+    </div>
+
+    <div class="card">
+      <h3>Generations Site (v2)</h3>
+      <a href="https://mohmedsaberoo.github.io/generations-site/#ihtsad" target="_blank">مشاهدة المشروع</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Abo Saber | كل الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
